@@ -18,7 +18,8 @@ module sqrt2_tb;
     integer file_pos, eof_reached, timed_out;
     integer max_tests;
 
-    string file_name = "tests_only_special_values.txt";
+    string file_name = "test.txt";
+    // string file_name = "tests_only_special_values.txt";
     // string file_name = "tests_full.txt";
     
     reg [15:0]  input_data, expected_result;
