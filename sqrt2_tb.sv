@@ -1,4 +1,4 @@
-`include "alekset.sv"
+`include "sqrt2.sv"
 
 module sqrt2_tb;
     localparam CLOCK_PERIOD_UNITS = 2;
